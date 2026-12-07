@@ -121,4 +121,10 @@ Replace the example IP with the address of the computer running the Java server.
 - User accounts are stored in `server/data/users.json`. The file is created automatically and is excluded from Git. Product, cart, order, review, transaction, and subscription data are stored in MySQL.
 - Do not expose the local server directly to the public internet.
 
+## Course project
+
+**Course:** Advanced Programming (Fall 2024)  
+**University:** Shahid Beheshti University  
+**Instructor:** Dr. Motjaba Vahidi-Asl
+
 More backend details are available in [`server/README.md`](server/README.md).
