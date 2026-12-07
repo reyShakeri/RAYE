@@ -1,0 +1,49 @@
+# Flutter and Dart
+**/.dart_tool/
+**/build/
+**/coverage/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+
+# Android and Gradle
+**/.gradle/
+**/local.properties
+**/*.iml
+**/captures/
+**/.cxx/
+**/key.properties
+**/*.keystore
+**/*.jks
+
+# iOS and Xcode
+**/Pods/
+**/.symlinks/
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/Flutter/ephemeral/
+**/DerivedData/
+**/xcuserdata/
+**/Runner/GeneratedPluginRegistrant.*
+**/ServiceDefinitions.json
+
+# Java and Maven
+**/target/
+**/out/
+**/*.class
+
+# Local configuration and user data
+**/server.properties
+**/users.json
+**/users.json.tmp
+**/logs/
+*.log
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
